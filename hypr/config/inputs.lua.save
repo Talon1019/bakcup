@@ -1,0 +1,24 @@
+-- Input configuration
+
+hl.config({
+    input = {
+        sensitivity = .5,
+        accel_profile = "flat",
+    },
+     cursor = {
+         no_hardware_cursors = 1,
+     },
+})
+
+hl.config({
+    input = {
+        touchpad = {
+            tap_to_click = true,
+            clickfinger_behavior = true,
+            natural_scroll = true, -- Optional
+        },
+    },
+})
+hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
+hl.gesture({ fingers = 3, direction = "down",       action = "close" })
+hl.gesture({ fingers = 3, direction = "up",         action = "fullscreen" })

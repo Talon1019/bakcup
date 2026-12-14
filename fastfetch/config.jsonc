@@ -1,0 +1,59 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "/home/talon/.config/fastfetch/art.txt",
+    "color": {
+      "1": "38;2;138;146;246"
+    },
+    "padding": {
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": "  󰅂  ",
+    "color": {
+      "keys": "38;2;138;146;246",
+      "title": "38;2;181;130;189"
+    }
+  },
+  "modules": [
+    "title",
+    {
+      "type": "custom",
+      "format": "----------------------------------------"
+    },
+    {
+      "type": "os",
+      "key": "OS   "
+    },
+    {
+      "type": "kernel",
+      "key": "KERN "
+    },
+    {
+      "type": "wm",
+      "key": "WM   "
+    },
+    {
+      "type": "terminal",
+      "key": "TERM "
+    },
+    {
+      "type": "shell",
+      "key": "SHELL"
+    },
+    {
+      "type": "uptime",
+      "key": "UP   "
+    },
+    {
+      "type": "memory",
+      "key": "RAM  "
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}

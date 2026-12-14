@@ -1,0 +1,10 @@
+[opener]
+edit = [
+    { run = 'nano "%s"', block = true, for = "unix" },
+]
+
+[open]
+prepend_rules = [
+    { url = "*.conf", use = "edit" },
+    { mime = "text/*", use = "edit" },
+]
